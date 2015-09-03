@@ -1,18 +1,5 @@
-## Introduction
-This file covers **Grapher** basics, such as models creation, projecting and paginating. 
-If you haven't setup the project yet, go over the step-stones in 
-[SETUP.md](https://github.com/lucasdavid/grapher/blob/master/docs/SETUP.md) file.
-
-## Configuring and running
-
-On [grapher/settings.py](https://github.com/lucasdavid/grapher/blob/master/grapher/settings.py), fill
-`DevelopmentSettings.DATABASES` with your database's appropriate credentials.
-
-Use the `manage.py` to create a instance of a server.
-```shell
-python manage.py runserver
-```
-*Please notice that this setup is UNSUITABLE for production.*
+This page covers **Grapher** basics, such as models creation, projecting and paginating. 
+If you haven't setup the project yet, take a look at [vertex](https://github.com/lucasdavid/vertex) repository, a small grapher usage demo.
 
 ## Defining basic models
 
@@ -23,7 +10,7 @@ such as web pages, mobile applications or other web services.
 In order to define a model, simply go to the `grapher/resources.py` file and declare a subclass of `GraphModelResource`:
 
 ```py
-class Post(resources.GraphModelResource):
+class Post(resources.EntityResource):
     schema = {
         'title': {'type': 'string'},
         'lead': {'type': 'string'},
@@ -42,7 +29,7 @@ You can switch the end-point, of course:
 ```py
 from .core import resources
 
-class Department(resources.GraphModelResource):
+class Department(resources.EntityResource):
     end_point = '/nice-departments'
     schema = {'name': {'type': 'string', 'required': True, 'minlength': 4}}
 
