@@ -4,7 +4,7 @@ This page covers introductory topics on grapher.
 Although this can be changed easily, grapher uses [neo4j](http://neo4j.com/) - a graph database - as its main persistence back-end. You can download neo4j from [here](http://neo4j.com/download/).
 
 ## Creating a new vertex of grapher
-[vertex](https://github.com/lucasdavid/vertex) can be used as a shortcut to use grapher, as it already implement the `manage.py`, `resources.py` and `settings.py` files.
+[vertex](https://github.com/lucasdavid/vertex) can be used as a shortcut to use grapher, as it already implements the `manage.py`, `resources.py` and `settings.py` files.
 
 Install grapher and vertex and run the server:
 ```shell
