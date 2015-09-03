@@ -1,0 +1,1 @@
+* [Setup for development](https://github.com/lucasdavid/grapher/wiki/Setup-for-development)
