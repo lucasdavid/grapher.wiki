@@ -19,9 +19,9 @@ Dev.DATABASES = {
 You can declare a new setting, as long as it extends the `settings.Settings` class.
 ```py
 from grapher import settings
-from grapher.settings import Development as Dev, Testing as Tes, Production as Pro
+from grapher.settings import Development, Testing, Production
 
-class SuperRestrictiveProduction(Pro):
+class SuperRestrictiveProduction(Production):
     ...
 
 settings.effective = SuperRestrictiveProduction
