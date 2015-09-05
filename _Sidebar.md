@@ -2,6 +2,8 @@
 * [Usage](https://github.com/lucasdavid/grapher/wiki/Usage)
     * [Getting started](https://github.com/lucasdavid/grapher/wiki/Getting-started)
     * [Basics](https://github.com/lucasdavid/grapher/wiki/Basics)
+    * [Projecting](https://github.com/lucasdavid/grapher/wiki/Projecting)
+    * [Paginating](https://github.com/lucasdavid/grapher/wiki/Paginating)
     * [Advanced](https://github.com/lucasdavid/grapher/wiki/Advanced)
     * [Events](https://github.com/lucasdavid/grapher/wiki/Events)
 * [Contributing](https://github.com/lucasdavid/grapher/wiki/Contributing)
