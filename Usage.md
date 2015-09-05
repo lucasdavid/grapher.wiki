@@ -7,3 +7,4 @@ This section describes usage cases for grapher.
 * [Paginating](https://github.com/lucasdavid/grapher/wiki/Paginating)
 * [Advanced](https://github.com/lucasdavid/grapher/wiki/Advanced)
 * [Events](https://github.com/lucasdavid/grapher/wiki/Events)
+* [Interacting with resources](https://github.com/lucasdavid/grapher/wiki/Interacting-with-resources)
