@@ -1,6 +1,8 @@
 * [Home](https://github.com/lucasdavid/grapher/wiki)
 * [Usage](https://github.com/lucasdavid/grapher/wiki/Usage)
     * [Getting started](https://github.com/lucasdavid/grapher/wiki/Getting-started)
+    * [Installing](https://github.com/lucasdavid/grapher/wiki/Installing)
+    * [Configuring](https://github.com/lucasdavid/grapher/wiki/Configuring)
     * [Basics](https://github.com/lucasdavid/grapher/wiki/Basics)
     * [Projecting](https://github.com/lucasdavid/grapher/wiki/Projecting)
     * [Paginating](https://github.com/lucasdavid/grapher/wiki/Paginating)
