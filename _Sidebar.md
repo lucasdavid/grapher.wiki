@@ -6,5 +6,6 @@
     * [Paginating](https://github.com/lucasdavid/grapher/wiki/Paginating)
     * [Advanced](https://github.com/lucasdavid/grapher/wiki/Advanced)
     * [Events](https://github.com/lucasdavid/grapher/wiki/Events)
+    * [Interacting with resources](https://github.com/lucasdavid/grapher/wiki/Interacting-with-resources)
 * [Contributing](https://github.com/lucasdavid/grapher/wiki/Contributing)
     * [Setup for development](https://github.com/lucasdavid/grapher/wiki/Setup-for-development)
