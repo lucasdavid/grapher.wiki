@@ -11,9 +11,10 @@ $ git clone https://github.com/lucasdavid/grapher
 ```shell
 $ cd path/to/grapher
 $ python setup.py develop
+$ pip install -r tests/requirements-dev.txt
 ```
 
 4. Try to run the tests
 ```shell
-nosetests
+$ nosetests
 ```
