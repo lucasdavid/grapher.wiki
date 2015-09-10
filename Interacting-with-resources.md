@@ -12,31 +12,25 @@ library:
 ```py
 import requests
 
-data = {'name': 'Computer Science'}
-response = requests.post('http://localhost/departments', json=data)
-
+response = requests.post('http://localhost/departments', json={'name': 'Computer Science'})
 assert response.status_code == 200
-data = response.json()
-department = data['created'][0]
 
+department = response.json()['created'][0]
 print('Department #%i: %s' % (department['_id'], department['name']))
 
 # I also accept lists for fast insertions!
-data = [{'name': 'Department %i' % i} for i in range(10)]
-response = requests.post('http://localhost/departments', json=data)
-
+response = requests.post('http://localhost/departments',
+                         json=[{'name': 'Department %i' % i} for i in range(10)])
 assert response.status_code == 200
 departments = response.json()['created']
 
 for department in departments:
-    # List the ID of each department created.
-    print(department['_id'])
+    print('%i: %s' % (department['_id'], department['name']))
 
 ```
 
 ## Updating
 You can use the **PATCH** and **PUT** methods to update your resources.
-
 ```py
 import requests
 
