@@ -48,15 +48,15 @@ You can trigger a event calling `.event_manager.trigger(event)`:
 
 ```py
 class Group(resources.EntityResource):
+    schema = {
+        'name': {'type': 'string', 'required': True},
+    }
+
     @classmethod
     def initialize(cls):
         if not cls.initialized:
             super().initialize()
             cls.event_manager().register('get_called', count_resource_retrieve)
-
-    schema = {
-        'name': {'type': 'string', 'required': True},
-    }
 
     def get(self):
         self.event_manager().trigger('get_called', request_data=request.get_json())
