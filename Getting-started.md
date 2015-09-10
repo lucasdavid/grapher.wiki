@@ -2,7 +2,7 @@ This page covers introductory topics on grapher: philosophy, ideas and basic con
 
 ## Resources
 
-REST leans on simplicity: the idea that web pages, apps and services can be implemented using one - or many - API that exposes [resources](http://restful-api-design.readthedocs.org/en/latest/resources.html). Grapher expects you to define your resources and make them available at a `resources.py` file.
+Grapher is built over the [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) concept. Simply putting, it exposes [resources](http://restful-api-design.readthedocs.org/en/latest/resources.html) through an API which will be consumed by client-side applications (e.g.: web pages, mobile applications, other web services).
 
 (1) Example of resource:
 
@@ -17,7 +17,9 @@ class Home(resources.Resource):
 
 Grapher will load all resources available and automatically bind them to an HTTP end-point. In (1), the resource `Home` will be associated to the [/home](http://localhost/home) end-point.
 
-Of course, you can change this by overriding the property `name` or the property `end_point` of your resource.
+> grapher expects you to define your resources and make them available at the `resources.py` file.
+
+Of course, you can change the end-point by overriding the property `name` or the property `end_point` of your resource.
 
 (2) Overriding `name`:
 ```py
@@ -33,5 +35,6 @@ class Home(resources.Resource):
 
 The code in (2) makes the resource `Home` accessible through the [/index](http://localhost/index) end-point, whereas (3) make it accessible through [/](http://localhost/).
 
-Note: these resources ARE, in fact, Flask-RESTFul resources, which implies that all that it's done with those can be applied here.
+> These resources ARE, in fact, Flask-RESTFul resources, which implies that all that it's done with those can be applied here.
 
+For more information on resources, go to the [Basics](https://github.com/lucasdavid/grapher/wiki/Basics) section.
