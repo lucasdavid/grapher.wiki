@@ -1,66 +1,26 @@
 This page covers advanced usage of **grapher**.
 
-## Available properties for resources
-The following class exemplifies the available properties which are considered by the Grapher.
-
-```py
-from .core import resources, repositories, serializers
-
-class User(resources.ModelResource):
-    name = 'CustomUser'
-    description = 'User\'s resource custom description'
-    end_point = 'custom-users'
-    
-    # Methods supported by Resource.
-    methods = ('GET', 'HEAD', 'OPTIONS', 'POST', 'PATCH', 'PUT', 'DELETE')
-    
-    # Persistence schema.
-    schema = {
-        'name': {
-            'type': str,
-            'required': True,
-            'help': 'The unique identity of a user.',
-			'identity': True,
-        },
-        'email': {
-            'type': str,
-            'required': False,
-            'help': 'A valid email account through which the user can be contacted.',
-			'index': True,
-        },
-        'password': {
-            'type': str,
-            'required': True,
-            'help': 'The password used by the user to log in the system.',
-			'visible': False,
-        },
-    }
-
-    repository_class = serializers.DynamicSerializer
-    serializer_class = serializers.GraphRepository
-```
-
 ## Taking control over the code-flow
-If you wish to change the default behavior, you can do it by simply overriding your **resource class** correspondent method.
+If you wish to change the default behavior of `EntityResources` or `RelationshipResources`, you can do it by simply overriding your **resource class** correspondent method.
 ```py
 from flask_restful import request
 from .core import resources
 
-class Task(resources.GraphModelResource):
+class Task(resources.EntityResource):
     schema = {
         'title': {'type': str},
         'lead': {'type': str},
     }
 	
     def get(self):
-		identity = request.args.get('identity')
-		
-		# Never raise 404. If task doesn't exist, create it.
-		task = self.repository.find(identity) or self.repository.create({})
+        identity = request.args.get('identity')
+	
+        # Never raise 404. If task doesn't exist, create it.
+        task = self.repository.find(identity) or self.repository.create({})
         
-		# Serialize data, preventing sensible data to be sent to clients.
-		task, fields = self.serializer.project(task)
-		
+        # Serialize data, preventing sensible data to be sent to clients.
+        task, fields = self.serializer.project(task)
+	
         return self.response(task, projection=fields)
 
 ```
