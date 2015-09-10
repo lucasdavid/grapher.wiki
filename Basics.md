@@ -2,8 +2,6 @@ This page covers **grapher** basics, such as resources declaration. If you haven
 
 ## Defining basic resources
 
-Grapher is built over the [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) concept. I.e., it exposes resources through an API which will be consumed by client-side applications (e.g.: web pages, mobile applications, other web services).
-
 In order to define a resource, simply declare a subclass of `Resource` in the `resources.py` file:
 ```py
 class Book(resources.Resource):
